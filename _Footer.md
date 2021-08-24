@@ -215,7 +215,7 @@ int main () {
 ---
 ## Part 7.6 ST表
   
-成员：$st[i][j]$ 表示以 $i$ 为起点，长度为 $2^i$ 的区间
+成员：st[i][j] 表示以 i 为起点，长度为 2^i 的区间
 
 ```cpp
 const int N;
